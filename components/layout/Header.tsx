@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Menu, Sparkles } from "lucide-react";
 import { MobileMenu } from "./MobileMenu";
 import { BUSINESS_SHORT_NAME } from "@/lib/constants";
@@ -16,47 +15,20 @@ const NAV_LINKS = [
 ];
 
 export function Header() {
-  const pathname = usePathname();
-  const isTransparentHero = pathname === "/";
-  const [scrolledPastHero, setScrolledPastHero] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-
-  useEffect(() => {
-    if (!isTransparentHero) return;
-    const onScroll = () => setScrolledPastHero(window.scrollY > 24);
-    onScroll();
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
-  }, [isTransparentHero]);
-
-  const scrolled = !isTransparentHero || scrolledPastHero;
 
   return (
     <>
-      <header
-        className={`sticky top-0 z-40 w-full transition-all duration-300 ${
-          scrolled
-            ? "bg-white/95 shadow-card backdrop-blur-sm"
-            : "bg-transparent"
-        }`}
-      >
+      <header className="sticky top-0 z-40 w-full bg-white/95 shadow-card backdrop-blur-sm">
         <div className="container flex h-20 items-center justify-between">
           <Link
             href="/"
             className="flex items-center gap-2 font-heading text-xl font-bold"
           >
-            <span
-              className={`flex h-9 w-9 items-center justify-center rounded-lg ${
-                scrolled ? "bg-navy" : "bg-white"
-              }`}
-            >
-              <Sparkles
-                className={`h-5 w-5 ${scrolled ? "text-gold" : "text-navy"}`}
-              />
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-navy">
+              <Sparkles className="h-5 w-5 text-gold" />
             </span>
-            <span className={scrolled ? "text-navy" : "text-white"}>
-              {BUSINESS_SHORT_NAME}
-            </span>
+            <span className="text-navy">{BUSINESS_SHORT_NAME}</span>
           </Link>
 
           <nav
@@ -67,9 +39,7 @@ export function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-accent ${
-                  scrolled ? "text-navy" : "text-white"
-                }`}
+                className="text-sm font-medium text-navy transition-colors hover:text-accent"
               >
                 {link.label}
               </Link>
@@ -86,9 +56,7 @@ export function Header() {
             type="button"
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
-            className={`flex h-11 w-11 items-center justify-center rounded-lg md:hidden ${
-              scrolled ? "text-navy" : "text-white"
-            }`}
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-navy md:hidden"
           >
             <Menu className="h-7 w-7" />
           </button>
