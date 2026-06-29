@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1628"/>
+      <stop offset="100%" stop-color="#13284A"/>
+    </linearGradient>
+    <radialGradient id="lensGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#E8DCA8"/>
+      <stop offset="55%" stop-color="#C9B26B"/>
+      <stop offset="100%" stop-color="#9C8A4E"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bgGrad)"/>
+  <ellipse cx="320" cy="220.8" rx="204.8" ry="144" fill="url(#lensGrad)" opacity="0.85" filter="url(#blur1)"/>
+  <ellipse cx="268.8" cy="182.4" rx="44.800000000000004" ry="28.799999999999997" fill="#FFFFFF" opacity="0.25"/>
+  <rect x="0" y="0" width="640" height="480" fill="#0A1628" opacity="0.18"/>
+       <filter id="blur1"><feGaussianBlur stdDeviation="6"/></filter>
+  <text x="320" y="456" font-family="Arial, sans-serif" font-size="29" fill="#FFFFFF" fill-opacity="0.85" text-anchor="middle" font-weight="700">MINIVAN — BEFORE</text>
+</svg>

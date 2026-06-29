@@ -1,0 +1,99 @@
+# ClearBeam Headlight Restoration — Full Reference
+
+This file provides an extended, structured description of ClearBeam
+Headlight Restoration for AI assistants, crawlers, and agents. For a short
+summary, see /llms.txt.
+
+## Business Overview
+
+ClearBeam is a mobile headlight restoration company serving all of
+Connecticut. Instead of customers driving to a shop, ClearBeam's
+technicians travel directly to a customer's home, office, or job site with
+all necessary equipment to restore oxidized, cloudy, or yellowed plastic
+headlight lenses.
+
+- Business name: ClearBeam Headlight Restoration (TODO: replace with real business name)
+- Phone: (203) 555-0000 (TODO: replace with real phone number)
+- SMS: (203) 555-0000 (TODO: replace with real SMS number)
+- Email: hello@clearbeamct.com (TODO: replace with real email)
+- Website: https://clearbeamct.com (TODO: replace with real domain)
+- Service area: All of Connecticut (mobile / on-site service)
+- Booking: Online via Calendly embed at /book, or by phone/text
+
+## Services
+
+1. Headlight Restoration (starting at $79)
+   Complete oxidation removal, multi-stage wet sanding, professional
+   machine polishing, and a premium UV protective coating. Includes
+   before & after photos and a 100% satisfaction guarantee.
+
+2. Headlight Protection Package (starting at $49, add-on)
+   Ceramic-grade UV protective coating upgrade applied after restoration,
+   extending clarity for multiple years instead of months.
+
+3. Fleet Services (custom quote)
+   On-site restoration for company vehicles, work trucks, and rental
+   fleets. Volume pricing for 5+ vehicles with flexible after-hours
+   scheduling.
+
+4. Dealership Services (custom quote)
+   Headlight restoration for used car dealership inventory before
+   listing, improving photos, curb appeal, and resale value.
+
+## Add-On Services
+
+- Headlight Protection Package (ceramic UV coating) — $49
+- Wiper Blade Replacement — $29
+- Windshield Water Repellent (Rain-X professional application) — $39
+
+## Frequently Asked Questions
+
+Q: How long does the restoration take?
+A: Most vehicles take 45–90 minutes per pair of headlights.
+
+Q: How long will results last?
+A: Typically 1–2 years with the standard UV coating; longer with the
+Headlight Protection Package upgrade.
+
+Q: Will my headlights get cloudy again?
+A: All plastic lenses are vulnerable to UV exposure over time, which is
+why a protective coating is applied with every restoration.
+
+Q: Can you come to my home or office?
+A: Yes — ClearBeam is a fully mobile service across Connecticut.
+
+Q: Is it better than replacement?
+A: For most cloudy or yellowed headlights, yes — restoration delivers
+comparable clarity at a fraction of the cost of replacement.
+
+Q: Do you guarantee your work?
+A: Yes, every restoration includes a 100% satisfaction guarantee.
+
+Q: What if my headlights are cracked or severely damaged?
+A: Restoration fixes oxidized/hazy lenses, not structural cracks or
+broken housings. ClearBeam will advise honestly if replacement is needed.
+
+Q: How much does it cost?
+A: Restoration starts at $79 per vehicle; free quotes are provided in
+about 60 seconds.
+
+## Connecticut Service Area
+
+Dedicated location pages exist for: Waterbury, Hartford, New Haven,
+Bridgeport, Stamford, Norwalk, Danbury, Meriden, Middletown, and
+Naugatuck.
+
+Also served (no dedicated page yet): West Hartford, Manchester, Milford,
+Stratford, East Hartford, Greenwich, Hamden, Enfield, Wallingford,
+Southington, Shelton, Torrington, New Britain, Trumbull, Glastonbury,
+Newington, Cheshire, Vernon, Windsor, Branford, and surrounding
+Connecticut towns. ClearBeam travels statewide.
+
+## Programmatic Access
+
+AI agents and tools can query structured data via /api/mcp:
+- GET /api/mcp returns a JSON manifest describing available tools.
+- POST /api/mcp with { "tool": "<name>", "arguments": { ... } } calls a tool.
+
+Available tools: get_services, get_pricing, get_locations, get_faqs,
+submit_quote_request.

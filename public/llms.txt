@@ -1,0 +1,40 @@
+# ClearBeam Headlight Restoration
+
+> Mobile headlight restoration company serving all of Connecticut. We travel
+> to customers' homes and offices to restore cloudy, yellowed, oxidized
+> headlight lenses to like-new clarity — typically for a fraction of the cost
+> of headlight replacement.
+
+## Business
+
+- Name: ClearBeam Headlight Restoration
+- Service area: Connecticut (statewide, mobile)
+- Service type: Mobile automotive headlight restoration and protection
+- Pricing: Restoration starts at $79 per vehicle; free quotes provided
+- Phone: (203) 555-0000 (TODO: replace with real number)
+- Email: hello@clearbeamct.com (TODO: replace with real email)
+- Website: https://clearbeamct.com (TODO: replace with real domain)
+
+## Key Pages
+
+- / — Homepage: overview of the service, pricing, guarantees, and reviews
+- /services — Overview of all services offered
+- /services/headlight-restoration — Core restoration service details and pricing
+- /services/headlight-protection — Ceramic UV protective coating upgrade
+- /services/fleet-services — On-site restoration for company fleets
+- /services/dealership-services — Inventory-prep restoration for dealerships
+- /locations — Full list of Connecticut cities and towns served
+- /book — Online booking page (Calendly embed + booking form)
+- /contact — Contact information and contact form
+- /faq — Frequently asked questions about restoration
+- /reviews — Customer reviews and testimonials
+- /blog — Educational articles about headlight restoration and CT driving safety
+
+## API for Programmatic Access
+
+- /api/mcp — Machine-readable manifest and tool-call endpoint (GET for manifest,
+  POST for tool calls: get_services, get_pricing, get_locations, get_faqs,
+  submit_quote_request)
+
+See /llms-full.txt for an extended description including full service
+details, FAQs, and the complete Connecticut service-area list.
